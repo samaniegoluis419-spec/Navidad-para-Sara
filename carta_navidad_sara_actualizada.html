@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10251d">
+<title>Una Navidad especial para Sara</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;color:#fff7e8;font-family:Georgia,serif;background:radial-gradient(ellipse at top,#35583d,#183326 48%,#0a1712);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.15;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:35px 35px}
+main{width:min(850px,92%);margin:auto;padding:28px 0 60px;position:relative;z-index:1}header{text-align:center;padding:30px 10px}
+.eyebrow{font:11px Arial;letter-spacing:.25em;text-transform:uppercase;color:#e8c879}h1{font-size:clamp(2.6rem,9vw,5rem);font-weight:normal;line-height:1.03;margin:16px 0;color:#fff3d8;text-shadow:0 3px 24px #e8c87955}.subtitle{font-style:italic;color:#e8ddc5;line-height:1.6}
+.lights{display:flex;justify-content:center;gap:22px;margin:24px}.bulb{width:10px;height:17px;border-radius:50%;background:#f4d47e;box-shadow:0 0 16px 5px #f4d47e88;animation:twinkle 1.8s infinite alternate}.bulb:nth-child(2n){background:#df7770;box-shadow:0 0 16px 5px #df777088}.bulb:nth-child(3n){background:#a8c99a;box-shadow:0 0 16px 5px #a8c99a88}@keyframes twinkle{to{opacity:.35;transform:scale(.8)}}
+.panel{background:linear-gradient(145deg,#fff9ebf5,#f0e3c9f5);color:#392d22;border:1px solid #e8c879;border-radius:22px;padding:clamp(22px,5vw,44px);box-shadow:0 18px 60px #0005;margin:22px auto;max-width:700px;text-align:center}.panel h2{font-weight:normal;color:#713532;font-size:2rem}.panel p{font-size:1.08rem;line-height:1.75}
+button{font:bold 1rem Arial;border:1px solid #e8c879;border-radius:999px;padding:14px 23px;background:linear-gradient(#b54b48,#842d32);color:#fff8e9;cursor:pointer;box-shadow:0 6px 18px #4b171744}button:hover{filter:brightness(1.12);transform:translateY(-2px)}button:focus-visible,.gift:focus-visible{outline:3px solid #d6b65f;outline-offset:4px}
+.gift{font-size:clamp(6rem,22vw,9rem);display:inline-block;cursor:pointer;animation:bob 2.6s ease-in-out infinite;user-select:none}@keyframes bob{50%{transform:translateY(-9px) rotate(2deg)}}.hidden{display:none!important}
+.letter{max-width:700px;margin:24px auto;background:#fff8e9;color:#46362b;padding:clamp(25px,6vw,54px);border-radius:5px 5px 18px 5px;box-shadow:0 15px 45px #0005;position:relative;animation:unfold .8s ease both}.letter:before{content:"";position:absolute;inset:12px;border:1px solid #d8c49b;pointer-events:none}@keyframes unfold{from{opacity:0;transform:perspective(700px) rotateX(-16deg) translateY(-12px)}to{opacity:1;transform:none}}.letter h2{text-align:center;color:#8d3434;font-weight:normal;font-size:2rem}.letter p{font-size:1.08rem;line-height:1.9;white-space:pre-line}.signature{text-align:right;font-style:italic;color:#8d3434;font-size:1.2rem;line-height:1.7}
+.actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:25px auto}.secret,.final{max-width:650px;margin:22px auto;padding:26px;border:1px solid #d8b96e;border-radius:18px;background:#10251ddd;text-align:center;animation:unfold .6s ease both}.secret h2,.final h2{font-weight:normal;color:#e8c879}.secret p,.final p{line-height:1.8;font-size:1.08rem}footer{text-align:center;color:#d5c6a7;font:11px Arial;letter-spacing:.12em;margin-top:35px}.snow{position:fixed;top:-15px;color:white;z-index:3;pointer-events:none;animation:fall linear forwards;text-shadow:0 0 8px white}@keyframes fall{to{transform:translateY(110vh) translateX(35px);opacity:.12}}.heart{position:fixed;z-index:4;pointer-events:none;animation:floatUp 2.5s ease-out forwards}@keyframes floatUp{to{transform:translateY(-180px) rotate(22deg);opacity:0}}.note{font:12px Arial;color:#6c6253;margin-top:12px}
+</style></head>
+<body><main>
+<header><div class="eyebrow">Un pequeño detalle hecho con cariño</div><h1>Una Navidad<br>especial ✨</h1><div class="subtitle">Sara, preparé algo para ti.<br>Espero que te guste.</div><div class="lights" aria-hidden="true"><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i></div></header>
+<section class="panel" id="welcome"><h2>Hay una sorpresa para ti 🎄</h2><p>No es un regalo enorme, pero sí es un pequeño detalle que preparé con mucho cariño. Toca el regalo para descubrirlo.</p><div><div class="gift" role="button" tabindex="0" aria-label="Abrir regalo" id="gift">🎁</div></div><button id="openGift">Abrir tu regalo</button><div class="note">Unas palabras esperan dentro…</div></section>
+<section class="letter hidden" id="letter" aria-live="polite"><h2>Para Sara ❤️</h2><p>Hola, Sara:
+
+Quería aprovechar esta Navidad para hacerte un pequeño detalle y desearte de corazón que la pases muy bonito junto a tu familia. Espero que disfrutes mucho estas fechas, que sonrías bastante y que tengas momentos que se conviertan en lindos recuerdos.
+
+También quería decirte que me alegra haberte conocido. Tal vez todavía nos falten muchas cosas por descubrir el uno del otro, pero espero que podamos seguir conociéndonos, compartiendo risas, conversaciones y muchos momentos juntos.
+
+No sé qué nos depare el futuro, pero me gustaría que sigamos creando recuerdos bonitos y que cada momento que compartamos tenga algo especial.
+
+Y bueno, no quería dejar pasar esta fecha sin desearte lo mejor. Espero que nunca te falten razones para sonreír y que la vida te regale muchas cosas bonitas.
+
+Cuídate mucho y disfruta muchísimo esta Navidad.
+
+¡Feliz Navidad, Sara! 🎄❤️</p><div class="signature">Con cariño,<br>Luis</div></section>
+<div class="actions hidden" id="actions"><button id="secretBtn">Hay algo más… ✨</button><button id="musicBtn" aria-pressed="false">♪ Activar música</button></div>
+<section class="secret hidden" id="secret" aria-live="polite"><h2>Un deseo más… ⭐</h2><p>La verdad, espero que el próximo año nos permita compartir muchos más momentos, conocernos un poquito mejor y tener nuevas razones para sonreír.</p></section>
+<div class="actions hidden" id="finalAction"><button id="surpriseBtn">Una última cosita ❤️</button></div>
+<section class="final hidden" id="final" aria-live="polite"><div style="font-size:3rem">🎄 💫 ❤️</div><h2>Gracias por ser parte de este año</h2><p>Y recuerda, Sara: hay personas que llegan a nuestra vida y hacen que algunos días sean un poquito más bonitos. Me alegra que seas una de ellas.</p><p style="color:#e8c879">Que tengas una Navidad preciosa. ❤️</p></section>
+<footer>HECHO CON CARIÑO · LUIS · NAVIDAD 2026</footer></main>
+<script>
+const $=id=>document.getElementById(id);let opened=false,audioCtx=null,musicTimer=null,noteIndex=0;
+function hearts(){for(let i=0;i<16;i++){const h=document.createElement('span');h.className='heart';h.textContent=Math.random()>.45?'❤️':'💛';h.style.left=(10+Math.random()*80)+'vw';h.style.bottom='8vh';h.style.fontSize=(14+Math.random()*18)+'px';h.style.animationDelay=(Math.random()*.5)+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),3200)}}
+function openGift(){if(opened)return;opened=true;$('gift').textContent='🎄';$('welcome').querySelector('h2').textContent='¡Espero que te guste! ❤️';$('openGift').classList.add('hidden');$('welcome').querySelector('.note').textContent='Aquí tienes tu pequeño detalle.';$('letter').classList.remove('hidden');$('actions').classList.remove('hidden');$('finalAction').classList.remove('hidden');hearts();setTimeout(()=>$('letter').scrollIntoView({behavior:'smooth',block:'center'}),180)}
+$('openGift').addEventListener('click',openGift);$('gift').addEventListener('click',openGift);$('gift').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openGift()}});
+$('secretBtn').addEventListener('click',()=>{const s=$('secret');s.classList.toggle('hidden');$('secretBtn').textContent=s.classList.contains('hidden')?'Hay algo más… ✨':'Cerrar mensajito';if(!s.classList.contains('hidden')){hearts();s.scrollIntoView({behavior:'smooth',block:'center'})}});
+$('surpriseBtn').addEventListener('click',()=>{$('final').classList.remove('hidden');hearts();$('final').scrollIntoView({behavior:'smooth',block:'center'})});
+function bell(freq){if(!audioCtx)return;const o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type='sine';o.frequency.value=freq;g.gain.setValueAtTime(.0001,audioCtx.currentTime);g.gain.exponentialRampToValueAtTime(.055,audioCtx.currentTime+.025);g.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+.7);o.connect(g);g.connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+.72)}
+const melody=[523.25,659.25,783.99,659.25,587.33,698.46,880,698.46,523.25,587.33,659.25,523.25];
+$('musicBtn').addEventListener('click',async()=>{if(musicTimer){clearInterval(musicTimer);musicTimer=null;$('musicBtn').textContent='♪ Activar música';$('musicBtn').setAttribute('aria-pressed','false');return}const AC=window.AudioContext||window.webkitAudioContext;if(!AC){$('musicBtn').textContent='Audio no disponible';return}audioCtx=audioCtx||new AC();await audioCtx.resume();bell(melody[noteIndex++%melody.length]);musicTimer=setInterval(()=>bell(melody[noteIndex++%melody.length]),520);$('musicBtn').textContent='Ⅱ Pausar música';$('musicBtn').setAttribute('aria-pressed','true')});
+function snow(){const s=document.createElement('span');s.className='snow';s.textContent=Math.random()>.5?'❄':'✦';s.style.left=Math.random()*100+'vw';s.style.fontSize=(9+Math.random()*13)+'px';s.style.opacity=.35+Math.random()*.6;s.style.animationDuration=(6+Math.random()*7)+'s';document.body.appendChild(s);setTimeout(()=>s.remove(),14000)}setInterval(snow,360);
+</script></body></html>
